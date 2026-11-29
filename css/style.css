@@ -1074,9 +1074,10 @@ header{
         margin: 10px auto 20px;
     }
 
+
 /* =========================================
-   IPAD LANDSCAPE ONLY - EXAM PAGE FIX
-   Does not change desktop or mobile layouts
+   IPAD LANDSCAPE - FINAL EXAM LAYOUT FIX
+   Existing mobile and desktop layouts preserved
 ========================================= */
 
 @supports (-webkit-touch-callout: none) {
@@ -1086,34 +1087,36 @@ header{
     and (max-width: 1366px) {
 
         .exam-body {
-            min-height: 100vh;
-            min-height: 100dvh;
+            display: block;
+            width: 100%;
             height: auto;
-            overflow-y: auto !important;
+            min-height: 100dvh;
+            padding: 0;
             overflow-x: hidden;
-            align-items: flex-start;
+            overflow-y: auto;
         }
 
         .exam-container {
             width: 100%;
-            min-height: 100vh;
+            max-width: 100%;
             min-height: 100dvh;
             height: auto;
-            overflow: visible;
             padding-bottom: 10px;
+            overflow: visible;
         }
 
-        /* Keep image and question side by side */
+        /* Image LEFT - Question RIGHT */
+
         .question-section {
             display: grid;
-            grid-template-columns: 55% 45%;
+            grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
             gap: 10px;
-            padding: 8px 15px;
+            padding: 10px 15px;
         }
 
-        /* Reduce image height */
         .image-box {
             height: 210px;
+            min-width: 0;
         }
 
         .image-box img {
@@ -1122,11 +1125,11 @@ header{
             object-fit: contain;
         }
 
-        /* Compact question box */
         .question-box {
             height: auto;
             min-height: 210px;
             padding: 12px;
+            min-width: 0;
         }
 
         .question-number {
@@ -1140,11 +1143,12 @@ header{
             margin-top: 10px;
         }
 
-        /* Compact answer options */
+        /* Answer options */
+
         .answer-row {
             min-height: 55px;
             padding: 5px 20px;
-            grid-template-columns: 55px 1fr 55px;
+            grid-template-columns: 55px minmax(0, 1fr) 55px;
         }
 
         .answer-letter {
@@ -1161,7 +1165,8 @@ header{
             font-size: 30px;
         }
 
-        /* Compact navigation */
+        /* Bottom navigation */
+
         .bottom-navigation {
             height: 75px;
             padding: 10px 15px;
