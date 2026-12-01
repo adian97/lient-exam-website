@@ -433,7 +433,7 @@
   {
     "id": 160,
     "question": "O sinal vertical de fundo azul:",
-    "image": "images/a/q140.jpg",
+    "image": "images/a/q190.jpg",
     "optionA": "Recomenda a utilização de correntes de neve.",
     "optionB": "Obriga a utilizar correntes de neve.",
     "optionC": "Indica a aproximação de troço de via com neve.",
@@ -443,7 +443,7 @@
 {
     "id": 161,
     "question": "A ultrapassagem ao velocípede:",
-    "image": "images/a/q140.jpg",
+    "image": "images/a/q191.jpg",
     "optionA": "Deve ser efectuada rapidamente.",
     "optionB": "Deve ser acompanhada de uso continuado dos sinais sonoros.",
     "optionC": "Não deve ser efectuada.",
@@ -453,7 +453,7 @@
 {
     "id": 162,
     "question": "Quando a via está congestionada, como devo",
-    "image": "images/a/q140.jpg",
+    "image": "images/a/q192.jpg",
     "optionA": "Parar para permitir que contorne o meu veículo pelo lado mais conveniente.",
     "optionB": "Encostar ao eixo da faixa de rodagem deixando a berma livre.",
     "optionC": "Encostar o mais possível à direita, ocupando a berma se necessário.",
@@ -463,7 +463,7 @@
 {
     "id": 163,
     "question": "O que me deve levar a moderar a velocidade no local em que circulo?",
-    "image": "images/a/q140.jpg",
+    "image": "images/a/q193.jpg",
     "optionA": "A diversidade de utentes de grande vulnerabilidade.",
     "optionB": "O traçado e características da via.",
     "optionC": "A possibilidade de ocorrência de condições atmosféricas adversas.",
