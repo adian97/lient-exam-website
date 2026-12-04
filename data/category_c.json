@@ -469,5 +469,35 @@
     "optionC": "A possibilidade de ocorrência de condições atmosféricas adversas.",
     "optionD": "",
     "correctAnswer": "B"
+  },
+  {
+    "id": 164,
+    "question": "O sinal de fundo branco indica trânsito proibido a:",
+    "image": "images/a/q194.jpg",
+    "optionA": "Veículos que transportam produtos susceptíveis de poluírem as águas.",
+    "optionB": "Veículos que transportam mercadorias perigosas.",
+    "optionC": "Todos os veículos pesados de mercadorias.",
+    "optionD": "",
+    "correctAnswer": "A"
+  },
+{
+    "id": 165,
+    "question": "Qual a indicação que este sinal vertical dá aos condutores?",
+    "image": "images/a/q195.jpg",
+    "optionA": "Que transitam fora de uma localidade e que devem circular a uma velocidade superior a 40 Km/h.",
+    "optionB": "Indica o local a partir do qual é permitido circular a velocidade superior a 40 Km/h.",
+    "optionC": "Indica a velocidade máxima a que os condutores são aconselhados a circular.",
+    "optionD": "",
+    "correctAnswer": "B"
+  },
+{
+    "id": 166,
+    "question": "Nesta situação, em qual dos casos se pode considerar que circulo a velocidade excessiva?",
+    "image": "images/a/q196.jpg",
+    "optionA": "Quando atingir uma velocidade próxima dos 90 km/h.",
+    "optionB": "Quando não conseguir parar o veículo no espaço livre e visível à minha frente.",
+    "optionC": "Quando não conseguir avistar a largura da faixa de rodagem ao longo de, pelo menos, 50 metros.",
+    "optionD": "",
+    "correctAnswer": "B"
   }
   ]
