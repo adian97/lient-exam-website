@@ -499,5 +499,15 @@
     "optionC": "Quando não conseguir avistar a largura da faixa de rodagem ao longo de, pelo menos, 50 metros.",
     "optionD": "",
     "correctAnswer": "B"
+  },
+  {
+    "id": 167,
+    "question": "Quando deve avançar o veículo verde, sabendo que se encontra perante o sinal de STOP?",
+    "image": "images/a/q197.jpg",
+    "optionA": "Em primeiro lugar se pretende mudar de direcção à esquerda.",
+    "optionB": "Em último lugar.",
+    "optionC": "Simultaneamente com o meu veículo, porque ambos seguimos em frente.",
+    "optionD": "",
+    "correctAnswer": "C"
   }
   ]
