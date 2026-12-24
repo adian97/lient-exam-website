@@ -516,7 +516,7 @@
     "image": "images/a/q199.jpg",
     "optionA": "A velocidade máxima autorizada.",
     "optionB": "A velocidade máxima recomendada.",
-    "optionC": "",
+    "optionC": "A velocidade mínima autorizada.",
     "optionD": "",
     "correctAnswer": "B"
   }
